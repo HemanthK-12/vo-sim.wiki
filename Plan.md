@@ -16,4 +16,4 @@ For this, I need to :
 - This custom backend will receive current state of vehicle and all of it's sensors, finds out the control values to give to the rotors of the drone and sends them to the drone's motors.
 - Plan is to include the RL model in the middle of this control backend to help it steer the drone.
 
-To do this, I follow (this guide)[https://pegasussimulator.github.io/PegasusSimulator/source/tutorials/create_custom_backend.html] in Pegasus documentation to build my backend. Will update when I finish.
+To do this, I follow [this guide](https://pegasussimulator.github.io/PegasusSimulator/source/tutorials/create_custom_backend.html) in Pegasus documentation to build my backend. Will update when I finish.
