@@ -3,7 +3,7 @@
 First,
 - we downloaded ISAACSIM.
 - We cloned and configured PX4-AutoPilot.
-- We connected both through Pegasus simulator using this code as base (spawn_isaacsim_withcode.py)[https://github.com/HemanthK-12/vo-sim/blob/main/spawn_isaacsim_withcode.py].
+- We connected both through Pegasus simulator using this code as base [spawn_isaacsim_withcode.py](https://github.com/HemanthK-12/vo-sim/blob/main/spawn_isaacsim_withcode.py).
 - Then controlled the drone movement through QGroundControl while PX4 make and Issac sim was running, turned out to be successful.
 
 Now, I want to make a Reinforcement learning model to steer the drone to achieve tasks like hovering, going in a trajectory,etc.
