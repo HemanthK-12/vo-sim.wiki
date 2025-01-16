@@ -17,3 +17,17 @@ For this, I need to :
 - Plan is to include the RL model in the middle of this control backend to help it steer the drone.
 
 To do this, I follow [this guide](https://pegasussimulator.github.io/PegasusSimulator/source/tutorials/create_custom_backend.html) in Pegasus documentation to build my backend. Will update when I finish.
+
+
+
+From what I read here, after writing the custom backend , we need to just import the multirotorconfig() there and write it in the main simulation file like this : 
+```
+        config_multirotor1 = MultirotorConfig()
+        config_multirotor1.backends = [NonlinearController(
+            trajectory_file=self.curr_dir + "/trajectories/pitch_relay_90_deg_2.csv",
+            results_file=self.curr_dir + "/results/single_statistics.npz",
+            Ki=[0.5, 0.5, 0.5],
+            Kr=[2.0, 2.0, 2.0]
+        )]
+``` 
+where trajectory_file, results_file, Ki and Kr are functions defined in the controller file.
